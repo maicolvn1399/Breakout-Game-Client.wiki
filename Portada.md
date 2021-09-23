@@ -1,4 +1,4 @@
-![](https://repositoriotec.tec.ac.cr/themes/Mirage2//images/MarcaTECRGB.png)
+![](https://github.com/maicolvn1399/Breakout-Game-Client/blob/main/image.png)
 
 Proyecto 1-Crazy Breakout
 
