@@ -1,4 +1,4 @@
-![](https://repositoriotec.tec.ac.cr/themes/Mirage2//images/MarcaTECRGB.png)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Frepositoriotec.tec.ac.cr%2F&psig=AOvVaw1-LcJDgXbV7eJrB4DQu1xj&ust=1632451689156000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCJDJs8yKlPMCFQAAAAAdAAAAABAK)
 
 Proyecto 1-Crazy Breakout
 
