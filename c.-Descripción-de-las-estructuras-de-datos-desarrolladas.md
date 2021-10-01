@@ -12,6 +12,10 @@ En el proyecto se hace uso de una lista enlazada para mapear la clasificación d
 Se muestra el uso de la lista enlazada
 
 ![](https://github.com/maicolvn1399/Breakout-Game-Client/blob/main/list.png)
+
+
 De esta forma se ingresan las clasificaciones de los bloques, despúes estos valores se seleccionan aleatoriamente en una lista distinta y de esta forma se mapean a los valores que representan los bloques que se ven en pantalla 
+
+
 ![](https://github.com/maicolvn1399/Breakout-Game-Client/blob/main/list1.png)
 
