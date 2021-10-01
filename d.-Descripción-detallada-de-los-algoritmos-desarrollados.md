@@ -1,1 +1,4 @@
-.
+Algoritmo de envió y recepción de mensajes: se implementó un algoritmo en el que se envían mensajes y se reciben mensajes de forma bidireccional (cliente -> servidor, servidor -> cliente) estos mensajes enviados utilizan el formato Json para enviar información, una vez que los mensajes llegan, el objeto Json es analizado y se toman decisiones con respecto al puntaje del jugador y la cantidad de bolas que el jugador debe tener en ese tiempo en especifico
+
+Algoritmo de mapeo de bloques: se implementó un algoritmo en el cual se usa una lista de booleanos, cada elemento representa un bloque, se implementan otra lista enlazada que contiene la clasificación de cada bloque y esto permite tener una guía de los bloques que aparecen en pantalla, se utiliza este método de mapeo porque permite distinguir los bloques y su clasificación, así como poner a los bloques en colores en especifico para que el jugador sea capaz de identificar a cual bloque se esta golpeando.
+
